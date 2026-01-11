@@ -1,0 +1,28 @@
+# --- Python 缓存与环境 ---
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+
+# --- 本地私密配置 ---
+# 忽略真实的配置文件，只上传 .example 模板
+config.json
+
+# --- 转换过程中的临时文件 ---
+# 忽略你在代码中为 LibreOffice 创建的独立环境目录
+LO_Profiles/
+temp/
+
+# --- 转换日志与测试数据 ---
+# 忽略失败任务的日志，因为每个人的运行结果不同
+failed_tasks.txt
+# 忽略你本地存放测试文件的输入输出文件夹
+source_test/
+
+# --- IDE (编辑器) 配置文件 ---
+.vscode/
+.idea/
+*.swp

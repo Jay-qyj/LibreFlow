@@ -1,0 +1,10 @@
+{
+    "libre_path": "C:/Program Files/LibreOffice/program/soffice.exe",
+    "input_dir": "data/input",
+    "output_dir": "data/output",
+    "max_workers": 4,
+    "timeout": 120,
+    "conversion_mode": 0,
+    "from_ext": [".docx", ".doc", ".rtf"],
+    "to_ext": "pdf"
+}
